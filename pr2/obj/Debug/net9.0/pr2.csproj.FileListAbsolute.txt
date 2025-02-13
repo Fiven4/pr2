@@ -1,0 +1,14 @@
+/Users/ivanvenikov/Desktop/Programms/C#/pr2/pr2/bin/Debug/net9.0/pr2
+/Users/ivanvenikov/Desktop/Programms/C#/pr2/pr2/bin/Debug/net9.0/pr2.deps.json
+/Users/ivanvenikov/Desktop/Programms/C#/pr2/pr2/bin/Debug/net9.0/pr2.runtimeconfig.json
+/Users/ivanvenikov/Desktop/Programms/C#/pr2/pr2/bin/Debug/net9.0/pr2.dll
+/Users/ivanvenikov/Desktop/Programms/C#/pr2/pr2/bin/Debug/net9.0/pr2.pdb
+/Users/ivanvenikov/Desktop/Programms/C#/pr2/pr2/obj/Debug/net9.0/pr2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ivanvenikov/Desktop/Programms/C#/pr2/pr2/obj/Debug/net9.0/pr2.AssemblyInfoInputs.cache
+/Users/ivanvenikov/Desktop/Programms/C#/pr2/pr2/obj/Debug/net9.0/pr2.AssemblyInfo.cs
+/Users/ivanvenikov/Desktop/Programms/C#/pr2/pr2/obj/Debug/net9.0/pr2.csproj.CoreCompileInputs.cache
+/Users/ivanvenikov/Desktop/Programms/C#/pr2/pr2/obj/Debug/net9.0/pr2.dll
+/Users/ivanvenikov/Desktop/Programms/C#/pr2/pr2/obj/Debug/net9.0/refint/pr2.dll
+/Users/ivanvenikov/Desktop/Programms/C#/pr2/pr2/obj/Debug/net9.0/pr2.pdb
+/Users/ivanvenikov/Desktop/Programms/C#/pr2/pr2/obj/Debug/net9.0/pr2.genruntimeconfig.cache
+/Users/ivanvenikov/Desktop/Programms/C#/pr2/pr2/obj/Debug/net9.0/ref/pr2.dll
